@@ -1,0 +1,6 @@
+streamlit
+openpyxl
+rapidfuzz
+xlrd
+playwright
+keyring

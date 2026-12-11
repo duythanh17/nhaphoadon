@@ -1,0 +1,37 @@
+{
+  "email": {
+    "host": "imap.gmail.com",
+    "user": "nhanphuc17hd@gmail.com",
+    "password": "",
+    "folder": "INBOX",
+    "days": 30
+  },
+  "catalog_file": "danhmuc_hang_3tsoft.xlsx",
+  "catalog_cols": {
+    "ma": "Ma_Vt",
+    "ten": "Ten_Vt",
+    "dvt": "Dvt"
+  },
+  "auto_threshold": 95,
+  "ask_threshold": 70,
+  "export": {
+    "ma_nhap_xuat": "331NK",
+    "kho_nhap": "HH",
+    "ma_tien_te": "VND",
+    "tien_to_chung_tu": "",
+    "so_chung_tu_bat_dau": 1,
+    "do_dai_so_chung_tu": 7,
+    "ma_hang_chiet_khau": "P1016"
+  },
+  "catalog_header_row": 5,
+  "doituong_file": "danhmuc_doituong.xlsx",
+  "dmdt": {
+    "tien_to": "C",
+    "do_dai_so": 3,
+    "nhom": "N003",
+    "loai": ""
+  },
+  "giu_file_ngay": 30,
+  "so_chu_ten_file": 3,
+  "thu_muc_luu_hoa_don": ""
+}
